@@ -29,6 +29,8 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.8",
+    "@emnapi/core": "^1.11.3",
+    "@emnapi/runtime": "^1.11.3",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.1",
     "size-limit": "^14.3.0",
