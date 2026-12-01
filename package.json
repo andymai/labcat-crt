@@ -28,13 +28,13 @@
     ]
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
+    "@biomejs/biome": "^2.6.9",
     "@emnapi/core": "^1.11.3",
     "@emnapi/runtime": "^1.11.3",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.1",
+    "lint-staged": "^17.6.2",
     "size-limit": "^14.3.0",
-    "turbo": "^2.11.12",
+    "turbo": "^2.11.13",
     "typescript": "^6.0.3"
   }
 }
