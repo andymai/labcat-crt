@@ -21,3 +21,8 @@ overrides:
   # esbuild <0.28.1 dev-server request smuggling (GHSA-g7r4-m6w7-qqqr); only
   # reaches us via @size-limit/esbuild, which never runs a dev server.
   esbuild: ">=0.28.1"
+  # css-what <8.1.0 selector stack overflows and delimiter injection
+  # (GHSA-2xp8-p559-r942, GHSA-4x64-245j-54h4, GHSA-9j36-46c5-8qff). svgo
+  # 4.1.0 (latest, via astro) pins ^7.0.0. The 8.x major only went ESM-only,
+  # which Node >=22.12 can require().
+  css-what: ">=8.1.0"
