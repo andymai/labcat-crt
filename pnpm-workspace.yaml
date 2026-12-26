@@ -26,3 +26,9 @@ overrides:
   # 4.1.0 (latest, via astro) pins ^7.0.0. The 8.x major only went ESM-only,
   # which Node >=22.12 can require().
   css-what: ">=8.1.0"
+  # domutils <4.1.0 has six advisories, two of them high (GHSA-42h4-gpjh-8xhf,
+  # GHSA-67qx-9g9r-35qr). It arrives through css-select, which svgo 4.1.0
+  # (latest, via astro) pins to ^6.0.0. css-select 7 is the first release that
+  # takes domutils 4. Do not override domutils alone: css-select 6 calls the
+  # isTag export that domutils 4 removed.
+  css-select: ">=7.0.0"
