@@ -1,0 +1,22 @@
+pnpm-workspace.yaml
+  s_fa04920626922d::t_9db0ea0737237d 29-34
+pnpm-lock.yaml
+  s_fa04920626922d::t_7785970b076ba0 11,1429-1431,1502-1504,1557-1559,1561-1563,1565-1567,1569-1571,1583-1585,1955-1957,3801,3866,3868,3870-3872,3914,3916-3918,3920,3922,3924,3926,3928-3930,3941
+  s_fa04920626922d::t_096c9d548dbe3a 4271,4273,4595
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ef617875806a8ab5004b5f62b015bd7acf29105e",
+  "prompts": {},
+  "sessions": {
+    "s_fa04920626922d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8af2989f-a956-4bc6-b9af-b7c9964810f0",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Andy Aragon <hi@andymai.com>"
+    }
+  }
+}
